@@ -1,0 +1,2 @@
+# PythonShri
+Shri study
